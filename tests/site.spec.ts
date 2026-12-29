@@ -14,6 +14,7 @@ const ALLOWED_LINKS = [
   /^#[a-z-]+$/,
   /^(\/|index\.html|privacy\.html)$/,
   /^mailto:dan@cinderpath\.ai(\?|$)/,
+  /^tel:\+12622780559$/,
   new RegExp(`^${COMPANY_LINKEDIN}$`),
   new RegExp(`^${FOUNDER_LINKEDIN}$`),
 ];
@@ -74,6 +75,22 @@ test.describe("Website", () => {
 
     await expect(email).toBeVisible();
     await expect(email).toHaveAttribute("href", /^mailto:dan@cinderpath\.ai/);
+  });
+
+  test("offers a phone number that starts a call", async ({ page }) => {
+    await page.goto(pageUrl("index.html"));
+
+    const phone = page.getByRole("link", { name: "(262) 278-0559" });
+
+    await expect(phone).toBeVisible();
+    await expect(phone).toHaveAttribute("href", "tel:+12622780559");
+  });
+
+  test("introduces the founder's specialty as Quality", async ({ page }) => {
+    await page.goto(pageUrl("index.html"));
+
+    await expect(page.locator(".hero p")).toContainText("specializing in Quality");
+    await expect(page).toHaveTitle("Cinderpath | AI Quality and Implementation Consulting");
   });
 
   test("links to the company and founder LinkedIn pages", async ({ page }) => {
