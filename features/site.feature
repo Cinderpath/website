@@ -5,10 +5,11 @@ Feature: Cinderpath website
 
   # Tests: tests/site.spec.ts
 
-  Scenario: The home page leads with AI quality
+  Scenario: The home page leads with AI implementation, backed by quality
     When a visitor opens the home page
     Then the headline is about AI features that can be trusted
-    And the services are "AI Quality Implementation" then "AI Implementation"
+    And what Cinderpath can build comes before the example of testing an answer
+    And the services are "AI Implementation" then "AI Quality Implementation"
 
   Scenario: A visitor checks an AI answer against its source
     When a visitor opens the home page
