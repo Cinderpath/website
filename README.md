@@ -23,7 +23,7 @@ npm test
 
 ## Deploy
 
-Netlify publishes `site/` when a change is merged to `main`. Pull requests get a preview.
+Netlify publishes `site/` to [venerable-cendol-8de03d.netlify.app](https://venerable-cendol-8de03d.netlify.app) when a change is merged to `main`. Pull requests get a preview, and tests must pass before merging.
 
 ## License
 
