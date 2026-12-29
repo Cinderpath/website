@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Cinderpath | AI Quality and Implementation Consulting</title>
+  <title>Cinderpath | AI Implementation and Quality Consulting</title>
   <meta name="description" content="AI consulting focused on Quality. I build AI features and make sure they're trustworthy before they ship.">
   <link rel="canonical" href="https://cinderpath.ai/">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://cinderpath.ai/">
-  <meta property="og:title" content="Cinderpath | AI Quality and Implementation Consulting">
+  <meta property="og:title" content="Cinderpath | AI Implementation and Quality Consulting">
   <meta property="og:description" content="I build AI features and make sure they're trustworthy before they ship.">
   <meta property="og:image" content="https://cinderpath.ai/og.png">
   <meta property="og:image:width" content="1200">
@@ -33,10 +33,22 @@
   <main id="main">
     <section class="wrap hero">
       <h1>Ship AI features you can trust.</h1>
-      <p>I'm Dan Holman, an AI engineer specializing in Quality. I test and strengthen the AI features your team has already built, or build new ones with quality built in from the start.</p>
+      <p>I'm Dan Holman, an AI engineer specializing in Quality. I build AI features into your product or workflow, with tests from day one. If you already have one, I'll measure it and make it more reliable.</p>
       <div class="actions">
         <a class="button" href="mailto:dan@cinderpath.ai?subject=AI%20project">Email me about your project</a>
         <a href="#services">See what I offer</a>
+      </div>
+    </section>
+
+    <section class="wrap section build" id="build" aria-labelledby="build-title">
+      <div class="intro">
+        <h2 id="build-title">What I can build for you</h2>
+        <p>Each one runs in your own stack, with tests that show how well it works.</p>
+      </div>
+      <div class="grid three">
+        <div class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h4"/></svg></span><h3>Answers from your documents</h3><p>People ask a question and get an answer that points to its source. Tests check that the source backs it up.</p></div>
+        <div class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="5" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="12" cy="21" r="2"/><path d="M6.5 6.5l3.4 3.4M17.5 6.5l-3.4 3.4M12 15v4"/></svg></span><h3>Agents that use your tools</h3><p>An agent looks things up and takes action in the systems you already have. Tests include attempts to trick it.</p></div>
+        <div class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 4v4h-4M20 15a8 8 0 0 1-14 3l-2-2M4 20v-4h4"/></svg></span><h3>Automated workflows</h3><p>AI takes on the reading, sorting and drafting that slow your team down. Cases it can't handle go to a person.</p></div>
       </div>
     </section>
 
@@ -73,19 +85,7 @@
         </div>
         <svg class="trail" aria-hidden="true"><path pathLength="1" d=""/></svg>
       </div>
-      <p class="moral">Two of those three sentences are wrong, and all three sound right. I build the tests that catch them before your customers do.</p>
-    </section>
-
-    <section class="wrap section" aria-labelledby="questions-title">
-      <div class="intro">
-        <h2 id="questions-title">Can your team answer these today?</h2>
-        <p>If not, that's where I start.</p>
-      </div>
-      <div class="grid three">
-        <div class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 18a8.5 8.5 0 1 1 16 0M12 14l4-5"/><circle cx="12" cy="15" r="1.3"/></svg></span><h3>How often is it wrong?</h3><p>You get a failure rate from a real test set, broken down by where it fails.</p></div>
-        <div class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.6-3 8-7 10-4-2-7-5.4-7-10V6z"/><path d="M9 11.8l2.2 2.2L15.2 10"/></svg></span><h3>Did the last change make it worse?</h3><p>A check in CI blocks a bad prompt or model change before your users find out.</p></div>
-        <div class="card"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v4h4M12 11v4M12 18v.01"/></svg></span><h3>What if a document tells it to misbehave?</h3><p>Tests plant hostile instructions and show whether the model follows them.</p></div>
-      </div>
+      <p class="moral">Two of those three sentences are wrong, and all three sound right. I build in the tests that catch mistakes like these before your customers do.</p>
     </section>
 
     <section class="section tinted" id="services" aria-labelledby="services-title">
@@ -95,6 +95,18 @@
           <p>Each project has a fixed scope and a fixed price, agreed before work starts.</p>
         </div>
         <div class="grid two">
+          <article class="card service">
+            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span>
+            <h3>AI Implementation</h3>
+            <p>For teams that know what they want AI to do and need it built, measured and running in their own stack.</p>
+            <ul>
+              <li>A working feature in your product or workflow, built around your data</li>
+              <li>Connections to the tools you already use, including through MCP</li>
+              <li>Evals and a CI gate from day one</li>
+              <li>Cost and speed budgets for each request, with tracing</li>
+              <li>Deployed in your stack, with hand-off docs</li>
+            </ul>
+          </article>
           <article class="card service">
             <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M16.2 16.2L21 21M8.2 11.2l2 2 3.6-4"/></svg></span>
             <h3>AI Quality Implementation</h3>
@@ -107,17 +119,6 @@
               <li>A written report, a ranked fix list, hand-off docs and a training session</li>
             </ul>
           </article>
-          <article class="card service">
-            <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg></span>
-            <h3>AI Implementation</h3>
-            <p>For teams that know what they want AI to do and need it built, measured and running in their own stack.</p>
-            <ul>
-              <li>Q&amp;A over your documents, tool-calling agents, workflow automation or MCP integrations</li>
-              <li>Evals and a CI gate from day one</li>
-              <li>Cost and speed budgets for each request, with tracing</li>
-              <li>Deployed in your stack, with hand-off docs</li>
-            </ul>
-          </article>
         </div>
       </div>
     </section>
@@ -127,7 +128,7 @@
         <h2 id="process-title">How a project runs</h2>
       </div>
       <ol class="steps">
-        <li><h3>Talk</h3><p>A 20-minute call about the feature, the data and what a wrong answer costs you.</p></li>
+        <li><h3>Talk</h3><p>A 20-minute call about what you want AI to do, the data it needs and what a wrong answer costs you.</p></li>
         <li><h3>Agree</h3><p>A written scope and price. Your data goes to a model provider only with your written permission, and you'll know which provider.</p></li>
         <li><h3>Build and hand off</h3><p>The work lands in your repository, with the docs your team needs to run it without me.</p></li>
       </ol>
@@ -136,7 +137,7 @@
     <section class="wrap section contact" id="contact" aria-labelledby="contact-title">
       <div class="intro">
         <h2 id="contact-title">Tell me what you're working on</h2>
-        <p>A few sentences is enough: what the feature does, who uses it and what worries you about it.</p>
+        <p>A few sentences is enough: what you'd like AI to do, or what worries you about the feature you have.</p>
         <a class="button" href="mailto:dan@cinderpath.ai?subject=AI%20project">Email me about your project</a>
         <p class="or">Or write to <a href="mailto:dan@cinderpath.ai?subject=AI%20project">dan@cinderpath.ai</a> or call <a class="phone" href="tel:+12622780559">(262) 278-0559</a></p>
       </div>

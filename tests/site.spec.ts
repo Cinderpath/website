@@ -22,13 +22,21 @@ const VIEWPORTS = [
 ] as const;
 
 test.describe("Website", () => {
-  test("leads with AI quality, then implementation", async ({ page }) => {
+  test("leads with AI implementation, backed by quality", async ({ page }) => {
     await page.goto(pageUrl("index.html"));
 
     await expect(page.getByRole("heading", { level: 1 })).toContainText(/trust/i);
+    await expect(page.locator("main > section h2")).toHaveText([
+      "What I can build for you",
+      "Would you ship this answer?",
+      "Two ways to work together",
+      "How a project runs",
+      "Tell me what you're working on",
+    ]);
+    await expect(page.locator("#build h3")).toHaveCount(3);
     await expect(page.locator("#services h3")).toHaveText([
-      "AI Quality Implementation",
       "AI Implementation",
+      "AI Quality Implementation",
     ]);
   });
 
@@ -88,7 +96,7 @@ test.describe("Website", () => {
     await page.goto(pageUrl("index.html"));
 
     await expect(page.locator(".hero p")).toContainText("specializing in Quality");
-    await expect(page).toHaveTitle("Cinderpath | AI Quality and Implementation Consulting");
+    await expect(page).toHaveTitle("Cinderpath | AI Implementation and Quality Consulting");
   });
 
   test("links to the company LinkedIn page", async ({ page }) => {

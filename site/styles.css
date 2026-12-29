@@ -46,6 +46,8 @@ a { color: var(--ember-ink); text-underline-offset: 0.2em; }
 .actions a:not(.button) { color: var(--ink); font-weight: 550; }
 
 .section { padding-block: clamp(3rem, 6vw, 5rem); }
+.build { padding-top: 0; }
+.build + .section { padding-top: 0; }
 .intro { max-width: 40rem; margin: 0 auto clamp(2rem, 4vw, 3rem); text-align: center; }
 .intro p { margin-top: 0.9rem; color: var(--muted); font-size: 1.15rem; }
 .grid { display: grid; gap: 1.5rem; }
@@ -55,7 +57,6 @@ a { color: var(--ember-ink); text-underline-offset: 0.2em; }
 .icon svg { width: 1.5rem; height: 1.5rem; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* The example: an answer, its source, and the path between them. */
-.example { padding-top: 0; }
 .panel { position: relative; display: grid; gap: 2rem; padding: clamp(1.75rem, 4vw, 3rem); border: 1px solid var(--line); border-radius: 1.5rem; background: #fff; box-shadow: 0 30px 60px -36px rgb(30 42 55 / 0.4); }
 .label { color: var(--muted); font-size: 1rem; }
 .asked { margin-top: 0.2rem; font-weight: 600; }
