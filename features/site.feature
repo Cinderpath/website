@@ -31,7 +31,7 @@ Feature: Cinderpath website
 
   Scenario: Links stay within the site, email and LinkedIn
     When a visitor opens any page
-    Then every link goes to a page on this site, "dan@cinderpath.ai", the listed phone number, or a listed LinkedIn page
+    Then every link goes to a page on this site, "dan@cinderpath.ai", the listed phone number, or the Cinderpath LinkedIn page
     And the footer names Cinderpath AI
 
   Scenario: The site is accessible and private

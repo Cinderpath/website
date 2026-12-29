@@ -9,14 +9,12 @@ const pageUrl = (file: string): string => pathToFileURL(path.join(SITE_DIR, file
 
 const PAGES = ["index.html", "privacy.html", "404.html"] as const;
 const COMPANY_LINKEDIN = "https://www.linkedin.com/company/cinderpath";
-const FOUNDER_LINKEDIN = "https://www.linkedin.com/in/danxholman";
 const ALLOWED_LINKS = [
   /^#[a-z-]+$/,
   /^(\/|index\.html|privacy\.html)$/,
   /^mailto:dan@cinderpath\.ai(\?|$)/,
   /^tel:\+12622780559$/,
   new RegExp(`^${COMPANY_LINKEDIN}$`),
-  new RegExp(`^${FOUNDER_LINKEDIN}$`),
 ];
 const VIEWPORTS = [
   { width: 360, height: 740 },
@@ -93,14 +91,12 @@ test.describe("Website", () => {
     await expect(page).toHaveTitle("Cinderpath | AI Quality and Implementation Consulting");
   });
 
-  test("links to the company and founder LinkedIn pages", async ({ page }) => {
+  test("links to the company LinkedIn page", async ({ page }) => {
     await page.goto(pageUrl("index.html"));
 
     const company = page.getByRole("link", { name: "Cinderpath on LinkedIn" });
-    const founder = page.getByRole("link", { name: "Dan Holman on LinkedIn" });
 
     await expect(company).toHaveAttribute("href", COMPANY_LINKEDIN);
-    await expect(founder).toHaveAttribute("href", FOUNDER_LINKEDIN);
   });
 
   for (const file of ["index.html", "privacy.html"]) {
