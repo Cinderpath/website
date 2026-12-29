@@ -101,6 +101,7 @@ mark.active.contradicts { background: var(--ember-pale); }
 .contact .button { margin-top: 2rem; }
 .contact .intro .or { margin-top: 1.25rem; font-size: 1.0625rem; }
 .contact .or a { font-weight: 600; }
+.contact .phone { white-space: nowrap; }
 
 footer { margin-top: auto; border-top: 1px solid var(--line); padding-block: 1.75rem; color: var(--muted); font-size: 0.98rem; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; }

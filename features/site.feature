@@ -27,10 +27,11 @@ Feature: Cinderpath website
     When a visitor opens the home page
     Then an email link to "dan@cinderpath.ai" is available
     And the address is readable without opening a mail client
+    And a phone link to "(262) 278-0559" is available
 
   Scenario: Links stay within the site, email and LinkedIn
     When a visitor opens any page
-    Then every link goes to a page on this site, "dan@cinderpath.ai", or a listed LinkedIn page
+    Then every link goes to a page on this site, "dan@cinderpath.ai", the listed phone number, or the Cinderpath LinkedIn page
     And the footer names Cinderpath AI
 
   Scenario: The site is accessible and private
