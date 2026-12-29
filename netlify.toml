@@ -1,0 +1,4 @@
+# The site is plain HTML and CSS: nothing to build, just publish the folder.
+[build]
+  publish = "site"
+  command = ""
